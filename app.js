@@ -8,6 +8,13 @@
                 num++
 
             }
-
         }
-        console.log(r, "is repeated ", num ," times")
+
+
+    if (num == 0){
+        console.log("This number is not correct")
+    }
+    else(
+
+        console.log(r, "is repeated ", num ," times" )
+    )
